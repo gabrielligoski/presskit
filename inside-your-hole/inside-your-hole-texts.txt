@@ -1,0 +1,28 @@
+Inside Your Hole: press texts
+
+Short description
+Chaotic multiplayer mini golf: tornadoes, black holes, falling TNT and a course editor to build your own holes.
+
+Description
+Inside Your Hole is chaotic online mini golf for up to 8 friends. Your job is to get the ball in the hole. Everyone else's job is to stop you: drop a tornado on a perfect putt, get the whole lobby drunk, or pull every ball into a black hole.
+
+When you're done laughing (or yelling), open the Level Editor and build a hole cruel enough to get them back. Or play the co-op Story Mode, where you get hit by a truck and wake up reincarnated as a mini golf ball.
+
+The free demo on Steam has the full Party Mode, the Level Editor and the first chapter of the Story Mode.
+
+Features
+- Up to 8 players online: Quick Play or a private room code. Dropped mid-match? Reconnect and you're back in the same game.
+- 28 power-ups: Tornado, Black Hole, Beer, Gas Giant, Super Size, Reversiball, Steal Power-Up, Ghost Ball, Rewind and more. A few help you. Most ruin someone else's shot.
+- Random match modifiers: Falling TNT, Blackout, Speed Golf and Steady Aim Forever. Tick the box during the vote and let fate decide.
+- Everyone votes on the next hole: Official courses, maps your friends nominate, or a mystery pick.
+- Level Editor: Platforms, ramps, bumpers, TNT, spinners, fans, portals and power-up boxes. Nominate your map in the vote and the whole lobby plays it, or export it as a file.
+- Story Mode: That Time I Got Reincarnated as a Mini Golf Ball and Defeated the Demon King. Solo or co-op with up to 8 players. Every shot is also your dodge. Chapter 1 is in the free demo; more chapters are in development.
+- Look the part: 8 hats, ball trails and hole effects.
+- Simple controls: Pull back from the ball like a slingshot and release.
+
+About the developer
+LigoskiCO is Gabriel Ligoski, a solo game developer from Brazil. Inside Your Hole is the studio's second game on Steam, after Villager's Hideout (2024).
+
+Steam: https://store.steampowered.com/app/5183090/
+Free demo: https://store.steampowered.com/app/5370510/
+Contact: gabriel.ligoski@gmail.com
